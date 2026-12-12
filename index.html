@@ -1,104 +1,64 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="عالم الكتب - متجر الكتب الورقية والإلكترونية">
-  <title>عالم الكتب | Book World</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="عالم الكتب - سوق الكتب الورقية والإلكترونية">
+<title>عالم الكتب | Book World</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="announcement">مرحباً بك في عالم الكتب — المعرفة تبدأ من هنا</div>
-  <header class="site-header">
-    <a class="brand" href="#" aria-label="الصفحة الرئيسية">
-      <span class="brand-mark">ك</span><span><b>عالم الكتب</b><small>BOOK WORLD</small></span>
-    </a>
-    <form class="search" id="searchForm">
-      <input id="searchInput" type="search" placeholder="ابحث عن كتاب أو مؤلف..." aria-label="ابحث عن كتاب">
-      <button aria-label="بحث">⌕</button>
-    </form>
-    <nav class="header-actions">
-      <button class="text-btn" id="accountBtn">حسابي</button>
-      <button class="cart-btn" id="cartOpen">السلة <span id="cartCount">0</span></button>
-    </nav>
-  </header>
+<div class="announcement">مرحباً بك في عالم الكتب — المعرفة تبدأ من هنا</div>
+<header class="site-header">
+<a class="brand" href="#" onclick="goHome();return false"><span class="brand-mark">ك</span><span><b>عالم الكتب</b><small>BOOK WORLD</small></span></a>
+<div class="search-location-wrap"><form class="search" id="searchForm"><input id="searchInput" type="search" placeholder="ابحث عن كتاب أو مؤلف أو بائع..."><button aria-label="بحث">⌕</button></form><select id="governorateSelect" aria-label="اختر المحافظة"><option value="الكل">كل المحافظات</option><option>القاهرة</option><option>الجيزة</option><option>الإسكندرية</option><option>القليوبية</option><option>السويس</option><option>الإسماعيلية</option><option>بورسعيد</option><option>دمياط</option><option>الدقهلية</option><option>الشرقية</option><option>الغربية</option><option>المنوفية</option><option>كفر الشيخ</option><option>البحيرة</option><option>الفيوم</option><option>بني سويف</option><option>المنيا</option><option>أسيوط</option><option>سوهاج</option><option>قنا</option><option>الأقصر</option><option>أسوان</option><option>البحر الأحمر</option><option>مطروح</option><option>شمال سيناء</option><option>جنوب سيناء</option><option>الوادي الجديد</option></select></div>
+<nav class="header-actions"><button class="text-btn" id="accountBtn">حسابي</button><button class="text-btn" id="favoritesOpen">♡ المفضلة <span id="favoritesCount">0</span></button><button class="cart-btn" id="cartOpen">السلة <span id="cartCount">0</span></button><button class="text-btn" onclick="startGuide()">دليل الاستخدام</button></nav>
+</header>
+<main>
+<section class="hero" id="homeTop">
+<div class="hero-copy"><span class="eyebrow">اكتشف عالماً من المعرفة</span><h1>كل كتاب هو<br><em>بداية حكاية.</em></h1><p>اكتشف كتباً تلهمك، وتعلّم أفكاراً جديدة، واشترِ أو اعرض كتابك في مجتمع القرّاء.</p><a class="primary-btn" href="#catalog">تصفح الكتب <span>←</span></a>
+<div class="hero-stats"><div><b>كتالوج متجدد</b><small>كتب المنصة</small></div><div><b>سوق مفتوح</b><small>عروض القرّاء</small></div><div><b>24/7</b><small>مركز المساعدة</small></div></div></div>
+<div class="hero-art"><div class="sun"></div><div class="book-stack"><div class="book book-one">قوة العادات</div><div class="book book-two">فكر بوضوح</div><div class="book book-three">رحلة المعرفة</div></div><div class="floating-note">اقرأ اليوم<br><b>لتُلهم الغد</b></div></div>
+</section>
+<section class="benefits"><div><span>✦</span><b>اختيارات متنوعة</b><small>عناوين من مجالات مختلفة</small></div><div><span>▣</span><b>ورقي وإلكتروني</b><small>اختر الصيغة المناسبة لك</small></div><div><span>♡</span><b>مساحة للناشرين</b><small>اعرض كتابك لجمهور جديد</small></div></section>
+<section class="black-friday"><div><span>BLACK FRIDAY</span><h2>عروض الجمعة البيضاء</h2><p>خصومات متنوعة على كتب الموقع: خصم بنسبة، اشترِ نسختين والثانية بنصف السعر، أو اشترِ 3 نسخ وادفع ثمن نسختين.</p></div><b>خصومات حتى 35%</b></section>
+<section class="promo-ad" id="promoAd"></section>
+<section class="section" id="catalog">
+<div class="section-heading"><div><span class="eyebrow">تصفّح مجموعتنا</span><h2>كتب عالم الكتب</h2></div><button class="link-btn" id="clearFilters">عرض الكل ←</button></div>
+<div class="filters" id="categoryFilters"><button class="filter active" data-category="الكل">الكل</button><button class="filter" data-category="تطوير الذات">تطوير الذات</button><button class="filter" data-category="المال والاستثمار">المال والاستثمار</button><button class="filter" data-category="الروايات">الروايات</button><button class="filter" data-category="التاريخ">التاريخ</button><button class="filter" data-category="العلوم">العلوم</button></div>
+<div class="catalog-tools"><span id="resultCount">كتب مختارة من المنصة</span><select id="sortSelect"><option value="featured">ترتيب مميز</option><option value="bestseller">الأكثر مبيعاً (عند توفر بيانات المبيعات)</option><option value="rating">الأعلى تقييماً</option><option value="low">السعر: من الأقل للأعلى</option><option value="high">السعر: من الأعلى للأقل</option></select><select id="formatSelect"><option value="الكل">كل الأنواع</option><option>ورقي</option><option>PDF</option></select></div>
+<div class="book-grid" id="bookGrid"></div><p class="empty-state hidden" id="emptyState">لم نعثر على كتب مطابقة لبحثك.</p>
+</section>
+<section class="section favorites-section hidden" id="favoritesSection"><div class="section-heading"><div><span class="eyebrow">قائمتك الخاصة</span><h2>كتب المفضلة</h2><p class="muted">الكتب التي تحفظها للرجوع إليها لاحقاً.</p></div><button class="link-btn" id="closeFavorites">العودة للمتجر ←</button></div><div class="book-grid" id="favoritesGrid"></div><p class="empty-state hidden" id="favoritesEmpty">لم تضف كتباً إلى المفضلة بعد.</p></section>
+<section class="section marketplace-section" id="community">
+<div class="section-heading"><div><span class="eyebrow">إعلانات المستخدمين</span><h2>كتب يعرضها أصحابها</h2><p class="muted">عروض تجريبية بأسماء افتراضية لشرح فكرة السوق، وليست حسابات أو إعلانات حقيقية.</p></div><button class="primary-btn" id="sellerBtn">اعرض كتابك الآن ←</button></div>
+<div class="filters" id="communityFilters"><button class="filter active" data-ccategory="الكل">الكل</button><button class="filter" data-ccategory="تطوير الذات">تطوير الذات</button><button class="filter" data-ccategory="المال والاستثمار">المال والاستثمار</button><button class="filter" data-ccategory="الروايات">الروايات</button><button class="filter" data-ccategory="التاريخ">التاريخ</button><button class="filter" data-ccategory="العلوم">العلوم</button></div>
+<div class="catalog-tools"><span id="communityCount">0 إعلان</span><button class="link-btn" id="communityShowAll">عرض الكل ←</button><select id="communitySort"><option value="new">الأحدث أولاً</option><option value="low">السعر: الأقل أولاً</option><option value="high">السعر: الأعلى أولاً</option></select></div>
+<div class="book-grid" id="communityGrid"></div><p class="empty-state" id="communityEmpty">لا توجد إعلانات من المستخدمين بعد. سجّل الدخول واعرض أول كتاب.</p>
+</section>
+<section class="seller-banner"><div><span class="eyebrow light">للكتّاب وأصحاب الكتب</span><h2>كتابك يستحق أن يصل إلى قارئه.</h2><p>اعرض كتابك في عالم الكتب وابدأ الوصول إلى مجتمع جديد من محبي القراءة.</p></div><button class="light-btn" id="sellerBannerBtn">اعرض كتابك الآن ←</button></section>
+<section class="book-page" id="bookPage"><button class="link-btn" onclick="location.hash=''">→ العودة للصفحة الرئيسية</button><div id="detailContent"></div></section>
+</main>
+<footer><a class="brand footer-brand" href="#"><span class="brand-mark">ك</span><span><b>عالم الكتب</b><small>BOOK WORLD</small></span></a><p>حيث تبدأ كل حكاية بفكرة، وكل نجاح بكتاب.</p><div class="footlinks"><button onclick="startGuide()">دليل الاستخدام</button><button onclick="toggleSupport(true)">مركز المساعدة</button><a href="https://wa.me/201070433905" target="_blank">واتساب</a><a href="tel:01070433905">اتصال</a></div><small>© 2026 عالم الكتب — نموذج تجريبي</small></footer>
 
-  <main>
-    <section class="hero">
-      <div class="hero-copy">
-        <span class="eyebrow">اكتشف عالماً من المعرفة</span>
-        <h1>كل كتاب هو<br><em>بداية حكاية.</em></h1>
-        <p>اكتشف كتباً تلهمك، وتعلّم أفكاراً جديدة، وابدأ رحلتك القادمة مع القراءة.</p>
-        <a class="primary-btn" href="#catalog">تصفح الكتب <span>←</span></a>
-        <div class="hero-stats"><div><b>+1,200</b><small>كتاب متنوع</small></div><div><b>+850</b><small>قارئ سعيد</small></div><div><b>24/7</b><small>تسوق بسهولة</small></div></div>
-      </div>
-      <div class="hero-art">
-        <div class="sun"></div>
-        <div class="book-stack"><div class="book book-one">قوة العادات</div><div class="book book-two">فكر بوضوح</div><div class="book book-three">رحلة المعرفة</div></div>
-        <div class="floating-note">اقرأ اليوم<br><b>لتُلهم الغد</b></div>
-      </div>
-    </section>
+<div class="overlay hidden" id="overlay"></div>
+<aside class="drawer" id="cartDrawer"><div class="drawer-head"><h3>سلة المشتريات</h3><button class="icon-btn" id="cartClose">✕</button></div><div class="cart-switch"><button type="button" class="active" id="showCartItems">السلة</button><button type="button" id="showTrashItems">سلة المهملات</button></div><div id="cartItems" class="cart-items"></div><div class="cart-total"><span>الإجمالي</span><b id="cartTotal">0 ج.م</b></div><div id="trashItems" class="cart-items hidden"></div><button class="primary-btn checkout-btn" id="checkoutBtn">متابعة إتمام الطلب</button><p class="demo-note">الدفع الإلكتروني غير مفعّل في هذه النسخة.</p></aside>
 
-    <section class="benefits">
-      <div><span>✦</span><b>اختيارات متنوعة</b><small>آلاف العناوين في مكان واحد</small></div>
-      <div><span>▣</span><b>ورقي وإلكتروني</b><small>اختر الصيغة المناسبة لك</small></div>
-      <div><span>♡</span><b>مساحة للناشرين</b><small>اعرض كتابك لجمهور جديد</small></div>
-    </section>
 
-    <section class="section" id="catalog">
-      <div class="section-heading"><div><span class="eyebrow">تصفّح مجموعتنا</span><h2>اكتشف كتابك المفضل</h2></div><button class="link-btn" id="clearFilters">عرض الكل ←</button></div>
-      <div class="filters" id="categoryFilters">
-        <button class="filter active" data-category="الكل">الكل</button>
-        <button class="filter" data-category="تطوير الذات">تطوير الذات</button>
-        <button class="filter" data-category="المال والاستثمار">المال والاستثمار</button>
-        <button class="filter" data-category="الروايات">الروايات</button>
-        <button class="filter" data-category="التاريخ">التاريخ</button>
-      </div>
-      <div class="catalog-tools"><span id="resultCount">نعرض لك كتباً مختارة</span><select id="sortSelect" aria-label="ترتيب الكتب"><option value="featured">ترتيب مميز</option><option value="low">السعر: الأقل أولاً</option><option value="high">السعر: الأعلى أولاً</option></select></div>
-      <div class="book-grid" id="bookGrid"></div>
-      <div class="section-heading community-heading"><div><span class="eyebrow">من القرّاء</span><h2>كتب يعرضها أصحابها</h2></div></div><div class="book-grid" id="communityGrid"></div>
-      <p class="empty-state hidden" id="emptyState">لم نعثر على كتب مطابقة لبحثك. جرّب كلمة أخرى.</p>
-    </section>
+<dialog id="accountDialog" class="modal"><button class="modal-close" data-close="accountDialog">✕</button><div id="accountContent"></div></dialog>
+<dialog id="sellerDialog" class="modal"><button class="modal-close" data-close="sellerDialog">✕</button><span class="eyebrow">مساحة البائعين</span><h2>اعرض كتابك</h2>
+<form id="sellerForm" class="stack-form">
+<label>عنوان الكتاب<input name="title" required></label><label>اسم المؤلف<input name="author" required></label><label>السعر بالجنيه<input name="price" type="number" min="1" required></label><label>المخزون المتاح<input name="stock" type="number" min="1" max="500" value="5" required><small>حدد عدد النسخ المتاحة للبيع.</small></label>
+<label>التصنيف<select name="category"><option>تطوير الذات</option><option>المال والاستثمار</option><option>الروايات</option><option>التاريخ</option><option>العلوم</option></select></label>
+<label>نوع الكتاب<select name="format"><option>ورقي</option><option>PDF</option></select></label><label>حالة الكتاب<select name="condition"><option>جديد</option><option>مستعمل - ممتاز</option><option>مستعمل - جيد</option></select></label>
+<label>اسم البائع / المكتبة<input name="seller" required></label><label>المحافظة / المدينة<input name="location" placeholder="مثال: القاهرة - مدينة نصر" required></label><label>رقم الهاتف<input name="phone" type="tel" required placeholder="رقم للتواصل"></label>
+<label>صورة البائع (اختياري)<input id="sellerAvatar" type="file" accept="image/*"></label><label>صور الكتاب (حتى 4 صور)<input id="sellerPhotos" type="file" accept="image/*" multiple></label><label>وصف الكتاب<textarea name="desc" rows="3" required></textarea></label><button class="primary-btn">نشر الإعلان</button></form>
+<p class="demo-note">الإعلانات تُحفظ محلياً في هذا النموذج فقط. لا تظهر للزوار الآخرين قبل ربط قاعدة بيانات.</p></dialog>
+<dialog id="checkoutDialog" class="modal"><button class="modal-close" data-close="checkoutDialog">✕</button><h2>إتمام الطلب</h2><form id="checkoutForm" class="stack-form"><label>الاسم<input name="name" required></label><label>رقم الهاتف<input name="phone" type="tel" required></label><label>العنوان<input name="address" required></label><label>طريقة الاستلام<select id="delivery"><option value="pickup">استلام شخصي — بدون رسوم</option><option value="bosta">بوسطة — تقديري 2 إلى 5 أيام</option><option value="aramex">أرامكس — تقديري 2 إلى 5 أيام</option><option value="post">البريد المصري — تقديري 3 إلى 7 أيام</option><option value="mylerz">مايلرز — تقديري 2 إلى 5 أيام</option></select></label><p class="demo-note" id="deliveryInfo">اختر طريقة الاستلام.</p><label>طريقة الدفع<select name="payment"><option>الدفع عند الاستلام</option><option>فودافون كاش (تعليمات دفع تجريبية)</option><option>InstaPay (تعليمات دفع تجريبية)</option><option>بطاقة بنكية / Visa (غير متصلة ببوابة دفع)</option></select></label><p class="demo-note">لن نطلب رقم PIN أو كلمة مرور أو OTP. خيارات المحافظ والبطاقات شكلية حتى ربط بوابة دفع رسمية.</p><button class="primary-btn">تأكيد الطلب التجريبي</button></form></dialog>
 
-    <section class="seller-banner">
-      <div><span class="eyebrow light">للكتّاب وأصحاب الكتب</span><h2>كتابك يستحق أن يصل إلى قارئه.</h2><p>اعرض كتابك في عالم الكتب وابدأ الوصول إلى مجتمع جديد من محبي القراءة.</p></div>
-      <button class="light-btn" id="sellerBtn">اعرض كتابك الآن ←</button>
-    </section>
-
-    <section class="newsletter">
-      <div><span class="eyebrow">رسائل من عالم المعرفة</span><h2>كن أول من يعرف جديدنا</h2><p>اشترك لتصلك أحدث الإصدارات والعروض.</p></div>
-      <form id="newsletterForm"><input type="email" placeholder="بريدك الإلكتروني" required><button class="primary-btn">اشتراك</button></form>
-    </section>
-  </main>
-
-  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">ك</span><span><b>عالم الكتب</b><small>BOOK WORLD</small></span></a><p>حيث تبدأ كل حكاية بفكرة، وكل نجاح بكتاب.</p><small>© 2026 عالم الكتب — نموذج مشروع تعليمي</small></footer>
-
-  <div class="overlay hidden" id="overlay"></div>
-  <aside class="drawer" id="cartDrawer" aria-label="سلة المشتريات">
-    <div class="drawer-head"><h3>سلة المشتريات</h3><button class="icon-btn" id="cartClose">✕</button></div>
-    <div id="cartItems" class="cart-items"></div>
-    <div class="cart-total"><span>الإجمالي</span><b id="cartTotal">0 ج.م</b></div>
-    <button class="primary-btn checkout-btn" id="checkoutBtn">متابعة إتمام الطلب</button>
-    <p class="demo-note">الدفع هنا تجريبي ولا تتم أي معاملة مالية حقيقية.</p>
-  </aside>
-
-  <dialog id="detailDialog" class="modal"><button class="modal-close" data-close="detailDialog">✕</button><div id="detailContent"></div></dialog>
-  <dialog id="accountDialog" class="modal"><button class="modal-close" data-close="accountDialog">✕</button><span class="eyebrow">مرحباً بك</span><h2>حساب عالم الكتب</h2><form id="accountForm" class="stack-form"><label>البريد الإلكتروني<input type="email" required placeholder="name@example.com"></label><label>كلمة المرور<input type="password" required minlength="6" placeholder="6 أحرف على الأقل"></label><button class="primary-btn">تسجيل الدخول (تجريبي)</button></form><p class="demo-note">هذه واجهة توضيحية؛ يلزم ربط قاعدة بيانات لتفعيل الحسابات الحقيقية.</p></dialog>
-  <dialog id="sellerDialog" class="modal"><button class="modal-close" data-close="sellerDialog">✕</button><span class="eyebrow">انضم إلى مجتمعنا</span><h2>اعرض كتابك</h2><form id="sellerForm" class="stack-form"><label>عنوان الكتاب<input name="title" required placeholder="عنوان الكتاب"></label><label>اسم المؤلف<input name="author" required placeholder="اسم المؤلف"></label><label>السعر بالجنيه<input name="price" type="number" min="1" required placeholder="مثال: 150"></label><label>اسم البائع<input name="seller" required placeholder="اسمك"></label><label>بيانات التواصل<input name="contact" required placeholder="رقم هاتف أو بريد"></label><label>وصف الكتاب<textarea name="desc" rows="3" required placeholder="نبذة عن الكتاب"></textarea></label><label>صورة الغلاف<input id="sellerCover" name="cover" type="file" accept="image/*"></label><label>نوع الكتاب<select name="format"><option>ورقي</option><option>إلكتروني</option></select></label><button class="primary-btn">إرسال طلب العرض</button></form><p class="demo-note">يتم حفظ الطلب محلياً في هذا النموذج التجريبي.</p></dialog>
-  <dialog id="checkoutDialog" class="modal"><button class="modal-close" data-close="checkoutDialog">✕</button><span class="eyebrow">خطوة أخيرة</span><h2>بيانات الطلب</h2><form id="checkoutForm" class="stack-form"><label>الاسم بالكامل<input required></label><label>رقم الهاتف<input type="tel" required></label><label>العنوان<input required></label><label>طريقة الدفع
-<select id="paymentMethod" required>
-<option value="cod">الدفع عند الاستلام</option>
-<option value="wallet">محفظة إلكترونية (واجهة تجريبية)</option>
-<option value="card">بطاقة بنكية / ميزة (واجهة تجريبية)</option>
-<option value="bank">تحويل بنكي (واجهة تجريبية)</option>
-</select>
-</label>
-<p class="demo-note" id="paymentHint">ستدفع قيمة الطلب عند استلام الكتب.</p><button class="primary-btn">تأكيد الطلب التجريبي</button></form></dialog>
-
-  <div class="toast" id="toast" role="status"></div>
-  <script src="script.js"></script>
-</body>
-</html>
+<div class="overlay hidden" id="guideOverlay"></div><div id="guidePanel" class="guide-panel hidden"><div class="drawer-head"><h3>دليل الاستخدام التفاعلي</h3><button class="icon-btn" onclick="endGuide()">✕</button></div><small id="guideCounter"></small><h3 id="guideTitle"></h3><p id="guideDescription"></p><div class="guide-actions"><button class="secondary-btn" id="guidePrev">السابق</button><button class="primary-btn" id="guideNext">التالي</button></div><p class="demo-note">سننقلك إلى مكان العنصر ونضع حوله إطاراً لتتعرف عليه.</p></div>
+<aside id="supportPanel" class="support-panel hidden"><div class="drawer-head"><h3>مركز المساعدة والشكاوى</h3><button class="icon-btn" onclick="toggleSupport(false)">✕</button></div><div class="support-tabs"><button class="active" data-tab="search">بحث عن كتاب</button><button data-tab="complaint">شكوى / اقتراح</button><button data-tab="paid">إعلان مدفوع</button></div><div id="supportSearchArea"><input id="supportSearch" placeholder="اكتب اسم الكتاب أو المؤلف..."><div id="supportResults"></div></div><div id="supportHelpArea" class="hidden"><input id="supportQuestion" placeholder="اكتب سؤالك (بيع، شراء، توصيل...)"><div id="supportAnswer" class="support-answer">اكتب استفسارك وسنقترح إجابة فورية.</div></div><div id="supportPaidArea" class="hidden"><h4>طلب إعلان مدفوع</h4><p class="demo-note">نموذج توضيحي لتقديم طلب ترويج كتاب أو مكتبة.</p><form id="paidAdForm" class="stack-form"><label>الاسم<input name="name" required></label><label>اسم المكتبة أو النشاط<input name="business" required></label><label>رقم التواصل<input name="phone" type="tel" required></label><label>الكتاب أو الإعلان المطلوب ترويجه<input name="adTitle" required></label><label>مدة الإعلان<select name="duration"><option>3 أيام</option><option>7 أيام</option><option>14 يوماً</option><option>30 يوماً</option></select></label><label>الميزانية المقترحة بالجنيه<input name="budget" type="number" min="1" required></label><button class="primary-btn">إرسال طلب الإعلان التجريبي</button></form></div><div id="supportComplaintArea" class="hidden"><form id="complaintForm" class="stack-form"><label>نوع الرسالة<select name="type"><option>شكوى</option><option>استفسار</option><option>اقتراح</option></select></label><label>الاسم<input name="name" required></label><label>رقم التواصل<input name="phone" required></label><label>اسم الشخص المُشتكى عليه (للشكوى فقط)<input name="accusedName"></label><label>اسم الكتاب المعروض (للشكوى فقط)<input name="bookName"></label><label>رقم هاتف الشخص المُشتكى عليه (للشكوى فقط)<input name="accusedPhone" type="tel"></label><label>التفاصيل<textarea name="message" required rows="3"></textarea></label><button class="primary-btn">حفظ الرسالة على هذا الجهاز</button></form></div><div class="support-contact"><button type="button" onclick="openCustomerChat()">محادثة خدمة العملاء</button><a href="https://wa.me/201070433905" target="_blank">واتساب 01070433905</a><a href="tel:01070433905">اتصال بخدمة العملاء</a></div></aside>
+<button class="support-float" id="supportFloat" aria-label="مركز المساعدة" onclick="toggleSupport()">Help</button>
+<dialog id="chatDialog" class="modal chat-modal"><button class="modal-close" data-close="chatDialog">✕</button><h2 id="chatTitle">المحادثة</h2><div id="chatThread" class="hidden"></div><div id="chatMessages" class="chat-messages"></div><form id="chatForm" class="chat-form"><input id="chatInput" placeholder="اكتب رسالة..." autocomplete="off" required><button class="primary-btn">إرسال</button></form><p class="demo-note">المحادثة محفوظة محلياً في هذا المتصفح كتجربة، وليست متصلة بالبائع أو بخدمة العملاء فعلياً.</p></dialog><div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body></html>
